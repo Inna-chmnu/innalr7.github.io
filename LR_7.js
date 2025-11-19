@@ -11,7 +11,7 @@ document.body.innerHTML = `
   <div class="error"></div>
   <input class="inna" placeholder="Чекаю питання!!!" maxlength="80">
   <div class="magicball">
-    <img src="img/magic.jpg" alt="magic ball" class="ball">
+    <img src="magic.jpg" alt="magic ball" class="ball">
     <p class="answer"></p>
   </div>
 </div>
@@ -47,4 +47,5 @@ function magicInna() {
 ball.addEventListener("click", magicInna); 
 input.addEventListener("keydown", e => {   
   if (e.key === "Enter") magicInna();
+
 });
