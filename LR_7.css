@@ -1,0 +1,73 @@
+body {
+  background: linear-gradient(135deg, #2b065c, #bd0e28);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.magic {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 400px;
+}
+
+.inna {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.magicball {
+  position: relative;
+}
+
+.ball {
+  width: 400px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.error {
+  color: #8f0000;
+  font-weight: bold;
+  margin-bottom: 10px;
+  height: 20px;
+}
+
+.shake {
+  animation: shake 0.7s;
+}
+
+.answer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  font-size: 40px;
+  width: 80%;
+}
+
+.show {
+  opacity: 1;
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(10deg); }
+  50% { transform: rotate(-10deg); }
+  75% { transform: rotate(6deg); }
+}
